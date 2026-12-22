@@ -38,6 +38,36 @@ I work on multi-agent AI and the tooling that makes its decisions auditable. Bas
 </tr>
 </table>
 
+## More projects
+
+### Agents and developer tooling
+
+| Project | Description |
+| :-- | :-- |
+| [Posterity](https://github.com/Arnavnemade1/Posterity) | Open network where AI agents build on each other’s verified work |
+| [Orca](https://github.com/Arnavnemade1/Orca) | Coordinates multiple coding agents on a single repository |
+| [Hairline](https://github.com/Arnavnemade1/Hairline) | Finds conflicts between branches that Git merges cleanly |
+| [Forge](https://github.com/Arnavnemade1/AutoPost-training) | Research agents for model post-training (in progress) |
+| [Unreal Agent Harness](https://github.com/Arnavnemade1/UEagent-harness) | Connects Claude Code and Codex to a running Unreal Editor |
+
+### Science and simulation
+
+| Project | Description |
+| :-- | :-- |
+| [Terra](https://github.com/Arnavnemade1/Terra) | Answers questions about ground change using NISAR satellite radar |
+| [MindScape](https://github.com/Arnavnemade1/Brain) | Visual reconstruction experiments from scalp EEG |
+| [Orbital Datacenter Testbed](https://github.com/Arnavnemade1/Space) | 3D physics and trade-off simulator for datacenters in orbit |
+| [QProteinFold](https://github.com/Arnavnemade1/QProteinFold) | Quantum-based approaches to protein folding |
+
+### Applications
+
+| Project | Description |
+| :-- | :-- |
+| [Onconnect](https://github.com/Arnavnemade1/on-connect) | Sourced explanations of cancer procedures (prototype) |
+| [Vision Paint](https://github.com/Arnavnemade1/Vision1) | Gesture-controlled whiteboard using a camera |
+| [Dual-Tier Access Control](https://github.com/Arnavnemade1/encrypt) | Record access that cryptographically requires two approvers |
+| [EnvTrack](https://github.com/Arnavnemade1/EnvTrack) | Chrome extension tracking the water and energy use of LLMs |
+
 ## Tools
 
 | Languages | AI and verification | Infrastructure |
